@@ -161,3 +161,16 @@
 | 8 | The Syndicate | Loading Screen | Paid | 5 | [GG](https://fortnite.gg/cosmetics?id=7926) | Rare | LSID_7926_Syndicate. |
 | 9 | Pairing Blades | Pickaxe | Paid | 7 | [GG](https://fortnite.gg/cosmetics?id=7930) | Epic | PID_7930_PairingBlades, dual blades. |
 | 10 | Syndicate Strike | Emote | Free | 3 | [GG](https://fortnite.gg/cosmetics?id=7937) | Rare | EID_7937_SyndicateStrike. |
+
+# Repository Policy
+
+## 1. Ownership
+All items listed in this repository are **owned by Epic Games**.
+
+## 2. Source
+The information in this repository is **collected from publicly available internet sources** and does **not represent official Epic Games content**.
+
+## 3.This warehouse is only for compiling the Battle Pass information.
+
+## 4. Repository Contributions
+All content in this repository has been compiled by **[ABDALLHRGX](https://github.com/ABDALLHRGX-Dev)**.
